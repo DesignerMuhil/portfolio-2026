@@ -39,8 +39,8 @@ const NAV_ITEMS = [
 const SOCIAL_ITEMS = [
   {
     label: "RESUME",
-    href: "/Muhil-Arasan-Resume.pdf",
-    download: "Muhil-Arasan-Resume.pdf",
+    href: "/Muhilarasan Product Designer.pdf",
+    download: "Muhilarasan Product Designer.pdf",
   },
   {
     label: "EMAIL",

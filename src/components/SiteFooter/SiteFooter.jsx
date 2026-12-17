@@ -21,7 +21,7 @@ import openLinkIcon from "../../assets/icons/open-link.svg";
 
 const FOOTER_LINKS = {
   message: "mailto:dezignermuhil@gmail.com",
-  cv: "/Muhil-Arasan-Resume.pdf",
+  cv: "/Muhilarasan Product Designer.pdf",
   mail: "mailto:dezignermuhil@gmail.com",
   phone: "+91 9344478374",
   linkedin: "https://www.linkedin.com/in/muhilarasan-manivannan-a65b022a8/",
